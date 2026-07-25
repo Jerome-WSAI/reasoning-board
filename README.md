@@ -36,6 +36,10 @@ Or add the marketplace entry once published.
 
 Replace `OWNER` with the GitHub organization or user that hosts this repository.
 
+## Testing
+
+See [docs/TESTING.md](docs/TESTING.md) for static gates, CLI smoke, and interactive checks.
+
 ## Usage
 
 ```text
