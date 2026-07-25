@@ -1,0 +1,33 @@
+# Local / secrets
+.env
+.env.*
+!.env.example
+*.local.md
+.claude/*.local.md
+*.pem
+*.key
+credentials.json
+secrets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Dependencies / build
+node_modules/
+dist/
+coverage/
+.cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/

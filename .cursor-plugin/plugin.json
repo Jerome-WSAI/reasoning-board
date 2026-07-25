@@ -1,0 +1,29 @@
+{
+  "name": "reasoning-board",
+  "displayName": "Reasoning Board",
+  "version": "0.1.0",
+  "description": "Structured multi-role reasoning pipeline with web research, domain specialists, and CEO-ready briefs — no code dumps by default.",
+  "author": {
+    "name": "Reasoning Board Contributors"
+  },
+  "homepage": "https://github.com/OWNER/reasoning-board",
+  "repository": "https://github.com/OWNER/reasoning-board",
+  "license": "MIT",
+  "keywords": [
+    "reasoning",
+    "decision-making",
+    "multi-agent",
+    "research",
+    "ceo-brief",
+    "mental-models"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "reasoning",
+    "pipeline",
+    "research"
+  ],
+  "skills": "skills",
+  "agents": "agents",
+  "commands": "commands"
+}
