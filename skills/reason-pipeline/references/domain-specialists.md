@@ -14,6 +14,7 @@ Call a specialist **only** when the topic clearly touches that domain. Skip unto
 ## Isolation
 
 Specialists:
+
 - Receive INTENT, SUCCESS, LIMITS, and a domain question list
 - Do **not** read other specialists’ drafts before synthesis
 - Return structured claims (id, text, confidence, assumptions)
